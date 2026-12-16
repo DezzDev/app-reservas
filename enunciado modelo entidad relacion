@@ -1,5 +1,5 @@
-BOOKLY: Sistema de gestión de reservas online
-A partir del siguiente enunciado se desea diseñar el modelo entidad-relación de una aplicación web para la gestión de reservas y citas online.
+Sistema de gestión de reservas online
+
 
 Se desea desarrollar una plataforma que permita a diferentes negocios registrarse y gestionar sus propios servicios, profesionales, horarios y reservas. Cada negocio dispondrá de un panel privado de administración y de una página pública personalizada mediante un enlace, desde la cual sus clientes podrán reservar citas sin necesidad de registrarse.
 
