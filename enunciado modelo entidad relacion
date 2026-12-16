@@ -1,0 +1,24 @@
+BOOKLY: Sistema de gestión de reservas online
+A partir del siguiente enunciado se desea diseñar el modelo entidad-relación de una aplicación web para la gestión de reservas y citas online.
+
+Se desea desarrollar una plataforma que permita a diferentes negocios registrarse y gestionar sus propios servicios, profesionales, horarios y reservas. Cada negocio dispondrá de un panel privado de administración y de una página pública personalizada mediante un enlace, desde la cual sus clientes podrán reservar citas sin necesidad de registrarse.
+
+De los negocios se desea almacenar un identificador, nombre comercial, dirección, teléfono, correo electrónico y horario general de apertura. Cada negocio puede tener uno o varios profesionales y ofrecer uno o varios servicios. Cada negocio gestiona sus propios datos y no puede acceder a la información de otros negocios.
+
+De los profesionales se desea almacenar un identificador, nombre, apellidos, teléfono y correo electrónico. Un negocio puede tener varios profesionales, aunque también puede funcionar con un único profesional, que puede ser el propio propietario. Cada profesional puede tener un horario de trabajo personalizado y puede realizar uno o varios servicios. Un servicio puede ser realizado por diferentes profesionales.
+
+De los servicios se desea conocer su identificador, nombre, descripción, precio y duración estimada. Cada servicio pertenece a un único negocio y puede ser realizado por uno o varios profesionales de dicho negocio.
+
+De los clientes se desea almacenar un identificador, nombre, teléfono y correo electrónico. Los clientes no necesitan registrarse en la plataforma para realizar una reserva, pero sus datos deben quedar almacenados para poder consultar su historial de citas. Un cliente puede realizar varias reservas y una misma reserva pertenece a un único cliente.
+
+De las reservas se desea almacenar un identificador, fecha, hora de inicio, hora de finalización, precio acordado y estado de la reserva. Cada reserva corresponde a un único negocio, un único cliente, un único servicio y un único profesional. Un profesional puede tener muchas reservas, pero no puede tener dos reservas que se solapen en el tiempo.
+
+Los negocios pueden configurar un horario general de apertura y los profesionales pueden tener horarios personalizados, siempre respetando las restricciones del negocio. El propietario es el encargado de gestionar los descansos, vacaciones y bloqueos de disponibilidad de los profesionales.
+
+El sistema debe comprobar la disponibilidad antes de confirmar una reserva. Los clientes podrán reservar con una antelación mínima de una hora y máxima de treinta días, valores que podrán ser modificados por cada negocio. Las reservas se confirmarán automáticamente y podrán cancelarse con una antelación mínima de dos horas, también configurable por el negocio.
+
+Cuando el propietario modifique el horario de un profesional y existan reservas que entren en conflicto con el nuevo horario, el sistema deberá advertirle y permitirle mantener excepciones de horario, reasignar las reservas a otros profesionales disponibles o cancelarlas. Las reservas confirmadas no se modificarán ni eliminarán automáticamente.
+
+Además, se deberá conservar un historial de las reservas, incluyendo aquellas que hayan sido canceladas, completadas o en las que el cliente no se haya presentado.
+
+El objetivo del proyecto es desarrollar una plataforma multiempresa que facilite la gestión de citas y permita a los clientes reservar servicios online de forma sencilla, evitando conflictos de horarios y centralizando la administración de cada negocio.
